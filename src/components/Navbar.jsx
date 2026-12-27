@@ -33,7 +33,11 @@ export default function Navbar() {
   const handleEnquireClick = () => {
     setMobileOpen(false);
     navigate('/contact', {
-      state: { interest: 'General Luxury Property Enquiry' },
+      state: {
+        interest: 'General Luxury Property Enquiry',
+        scrollToForm: true,
+        requestKey: Date.now(),
+      },
     });
   };
 
@@ -185,7 +189,7 @@ export default function Navbar() {
                 <button
                   type="button"
                   onClick={handleEnquireClick}
-                  className="w-full py-3.5 bg-[#C8A070] text-[#211A14] text-xs font-semibold uppercase tracking-[0.22em] hover:bg-[#FAF7F3] transition-colors"
+                  className="w-full rounded-full py-3.5 bg-[#C8A070] text-[#211A14] text-xs font-semibold uppercase tracking-[0.22em] hover:bg-[#FAF7F3] transition-colors"
                 >
                   Enquire Now
                 </button>

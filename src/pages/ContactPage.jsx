@@ -8,13 +8,15 @@ import { LUXURY_EASE } from '../components/Reveal';
 export default function ContactPage() {
   const location = useLocation();
   const selectedInterest = location.state?.interest || '';
+  const scrollToForm = Boolean(location.state?.scrollToForm);
+  const requestKey = location.state?.requestKey || 0;
 
   return (
     <motion.div
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
-      exit={{ opacity: 0 }}
-      transition={{ duration: 0.45, ease: LUXURY_EASE }}
+      transition={{ duration: 0.4, ease: LUXURY_EASE }}
+      className="bg-[#FAF7F3]"
     >
       <PageBanner
         eyebrow="Private Office"
@@ -25,7 +27,11 @@ export default function ContactPage() {
         crumbLabel="Contact"
       />
 
-      <ContactSection selectedInterest={selectedInterest} />
+      <ContactSection
+        selectedInterest={selectedInterest}
+        scrollToForm={scrollToForm}
+        requestKey={requestKey}
+      />
     </motion.div>
   );
 }

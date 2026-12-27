@@ -66,7 +66,15 @@ export default function HomePage() {
     >
       <Hero
         onExploreClick={() => navigate('/properties')}
-        onContactClick={() => navigate('/contact')}
+        onContactClick={() =>
+          navigate('/contact', {
+            state: {
+              interest: 'General Luxury Property Enquiry',
+              scrollToForm: true,
+              requestKey: Date.now(),
+            },
+          })
+        }
       />
 
       {/* Concise Homepage Welcome & Destination Overview */}

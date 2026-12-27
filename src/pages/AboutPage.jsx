@@ -19,7 +19,15 @@ export default function AboutPage() {
       {/* Unified About Us page (seamless light editorial header + content, no boxy dark banner border) */}
       <AboutSection
         showBreadcrumb
-        onEnquireClick={() => navigate('/contact')}
+        onEnquireClick={() =>
+          navigate('/contact', {
+            state: {
+              interest: 'General Luxury Property Enquiry',
+              scrollToForm: true,
+              requestKey: Date.now(),
+            },
+          })
+        }
       />
 
       <TestimonialsSection />

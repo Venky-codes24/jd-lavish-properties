@@ -39,7 +39,13 @@ export default function PropertiesPage() {
 
   const handleRequestViewing = (property) => {
     setSelectedProperty(null);
-    navigate('/contact', { state: { interest: property.name } });
+    navigate('/contact', {
+      state: {
+        interest: property.name,
+        scrollToForm: true,
+        requestKey: Date.now(),
+      },
+    });
   };
 
   return (

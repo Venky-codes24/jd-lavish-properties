@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight, CheckCircle2, Mail, MapPin, Phone } from 'lucide-react';
 import { PROPERTIES, SERVICES } from '../data/siteData';
@@ -10,7 +10,13 @@ const INTEREST_OPTIONS = [
   ...SERVICES.map((s) => s.title),
 ];
 
-export default function ContactSection({ selectedInterest }) {
+export default function ContactSection({
+  selectedInterest,
+  scrollToForm = false,
+  requestKey = 0,
+}) {
+  const sectionRef = useRef(null);
+  const nameInputRef = useRef(null);
   const [formData, setFormData] = useState({
     fullName: '',
     email: '',
@@ -28,7 +34,19 @@ export default function ContactSection({ selectedInterest }) {
       }));
       setSubmitted(false);
     }
-  }, [selectedInterest]);
+  }, [selectedInterest, requestKey]);
+
+  useEffect(() => {
+    if (!scrollToForm) return undefined;
+    const timer = setTimeout(() => {
+      sectionRef.current?.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start',
+      });
+      nameInputRef.current?.focus({ preventScroll: true });
+    }, 120);
+    return () => clearTimeout(timer);
+  }, [scrollToForm, requestKey]);
 
   const handleChange = (e) => {
     const { name, value } = e.target;
@@ -40,8 +58,18 @@ export default function ContactSection({ selectedInterest }) {
     setSubmitted(true);
   };
 
+  const mailtoHref = `mailto:enquiries@jdlavishproperties.com?subject=${encodeURIComponent(
+    `Enquiry: ${formData.interest}`
+  )}&body=${encodeURIComponent(
+    `Name: ${formData.fullName}\nEmail: ${formData.email}\nPhone: ${formData.phone}\nInterest: ${formData.interest}\n\nMessage:\n${formData.message}`
+  )}`;
+
   return (
-    <section id="contact" className="bg-[#FAF7F3] py-16 md:py-24">
+    <section
+      id="contact"
+      ref={sectionRef}
+      className="scroll-mt-24 bg-[#FAF7F3] py-16 md:py-24"
+    >
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
           {/* Left column: Private Office details */}
@@ -152,25 +180,33 @@ export default function ContactSection({ selectedInterest }) {
                       <span className="font-medium text-[#211A14]">
                         {formData.interest}
                       </span>
-                      . Connect this form to your preferred backend or CRM
-                      endpoint to receive live client submissions.
+                      . You can also open this enquiry in your email client
+                      below.
                     </p>
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setSubmitted(false);
-                        setFormData({
-                          fullName: '',
-                          email: '',
-                          phone: '',
-                          interest: INTEREST_OPTIONS[0],
-                          message: '',
-                        });
-                      }}
-                      className="mt-8 rounded-full border border-[#211A14] px-6 py-3 text-xs font-medium uppercase tracking-[0.2em] text-[#211A14] hover:bg-[#211A14] hover:text-[#FAF7F3] transition-colors"
-                    >
-                      Send Another Enquiry
-                    </button>
+                    <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+                      <a
+                        href={mailtoHref}
+                        className="rounded-full bg-[#C8A070] px-7 py-3.5 text-xs font-semibold uppercase tracking-[0.2em] text-[#211A14] hover:bg-[#211A14] hover:text-[#FAF7F3] transition-colors"
+                      >
+                        Open in Email App
+                      </a>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setSubmitted(false);
+                          setFormData({
+                            fullName: '',
+                            email: '',
+                            phone: '',
+                            interest: INTEREST_OPTIONS[0],
+                            message: '',
+                          });
+                        }}
+                        className="rounded-full border border-[#211A14] px-6 py-3.5 text-xs font-medium uppercase tracking-[0.2em] text-[#211A14] hover:bg-[#211A14] hover:text-[#FAF7F3] transition-colors"
+                      >
+                        Send Another Enquiry
+                      </button>
+                    </div>
                   </motion.div>
                 ) : (
                   <form onSubmit={handleSubmit} className="space-y-6">
@@ -183,6 +219,7 @@ export default function ContactSection({ selectedInterest }) {
                           Full Name
                         </label>
                         <input
+                          ref={nameInputRef}
                           id="fullName"
                           name="fullName"
                           type="text"

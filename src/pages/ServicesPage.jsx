@@ -10,7 +10,13 @@ export default function ServicesPage() {
   const navigate = useNavigate();
 
   const handleSelectService = (serviceTitle) => {
-    navigate('/contact', { state: { interest: serviceTitle } });
+    navigate('/contact', {
+      state: {
+        interest: serviceTitle,
+        scrollToForm: true,
+        requestKey: Date.now(),
+      },
+    });
   };
 
   return (
