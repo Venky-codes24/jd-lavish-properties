@@ -134,118 +134,37 @@ export default function AboutSection({ onEnquireClick, showBreadcrumb = false })
 
         {/* Main Two-Column Composition */}
         <div className="mt-14 lg:mt-20 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
-          {/* LEFT SIDE */}
-          <div className="lg:col-span-6 relative">
-            <div className="relative w-full pt-5 pb-6 pl-3 sm:pl-6 pr-3 sm:pr-6">
-              {/* Soft lavender decorative shape */}
-              <motion.div
-                animate={{ y: [0, -7, 0] }}
-                transition={{
-                  duration: 7,
-                  repeat: Infinity,
-                  ease: 'easeInOut',
-                }}
-                aria-hidden="true"
-                className="absolute top-0 left-0 h-44 w-44 sm:h-52 sm:w-52 rounded-3xl bg-[#E7E6EF]"
-              />
-
-              {/* Subtle ivory backdrop shape */}
-              <div
-                aria-hidden="true"
-                className="absolute bottom-1 right-0 h-44 w-48 sm:h-56 sm:w-56 rounded-3xl bg-[#FAF7F3] border border-[#D7C6B3]"
-              />
-
-              {/* Small gold decorative line */}
-              <div
-                aria-hidden="true"
-                className="hidden sm:block absolute top-14 -left-1 h-24 w-px bg-[#C8A070]"
-              />
-
-              {/* Subtle 3D-inspired architectural prism */}
-              <motion.div
-                animate={{ y: [0, -8, 0] }}
-                transition={{
-                  duration: 8,
-                  repeat: Infinity,
-                  ease: 'easeInOut',
-                }}
-                aria-hidden="true"
-                className="absolute -top-2 right-2 sm:right-6 z-20 rounded-2xl bg-[#FAF7F3] p-3 border border-[#D7C6B3] shadow-sm"
-              >
-                <svg
-                  width="48"
-                  height="48"
-                  viewBox="0 0 64 64"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                  className="block"
-                >
-                  <path
-                    d="M32 6L56 19V45L32 58L8 45V19L32 6Z"
-                    fill="#E7E6EF"
-                    fillOpacity="0.65"
-                    stroke="#C8A070"
-                    strokeWidth="1.4"
-                  />
-                  <path
-                    d="M32 6V32M32 32L56 19M32 32L8 19M32 32V58"
-                    stroke="#211A14"
-                    strokeOpacity="0.5"
-                    strokeWidth="1.2"
-                  />
-                  <path
-                    d="M20 25.5L32 19L44 25.5V38.5L32 45L20 38.5V25.5Z"
-                    fill="#FAF7F3"
-                    fillOpacity="0.9"
-                    stroke="#C8A070"
-                    strokeWidth="1.2"
-                  />
-                </svg>
-              </motion.div>
-
-              {/* Main rounded architectural image container */}
-              <motion.div
-                initial={{ opacity: 0, y: 28 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.2 }}
-                transition={{ duration: 0.85, ease: LUXURY_EASE }}
-                className="relative z-10 overflow-hidden rounded-3xl bg-[#211A14] shadow-[0_20px_45px_-22px_rgba(33,26,20,0.28)]"
-              >
+          {/* LEFT SIDE: Clean gallery-grade architectural image frame */}
+          <div className="lg:col-span-6">
+            <motion.div
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.2 }}
+              transition={{ duration: 0.85, ease: LUXURY_EASE }}
+              className="overflow-hidden rounded-3xl bg-[#FAF7F3] border border-[#D7C6B3] shadow-[0_22px_50px_-24px_rgba(33,26,20,0.22)]"
+            >
+              <div className="overflow-hidden bg-[#211A14]">
                 <motion.img
                   whileHover={{ scale: 1.03 }}
                   transition={{ duration: 0.85, ease: LUXURY_EASE }}
                   src="/images/prop-estate.jpg"
                   alt="Modern luxury villa architecture with warm cedar accents and tranquil pool"
-                  className="w-full aspect-[4/4.2] object-cover"
+                  className="w-full aspect-[4/4] object-cover"
                 />
-              </motion.div>
+              </div>
 
-              {/* Small floating information card */}
-              <motion.div
-                initial={{ opacity: 0, y: 18 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.2 }}
-                transition={{ duration: 0.75, delay: 0.18, ease: LUXURY_EASE }}
-                className="relative sm:absolute sm:-bottom-2 sm:left-2 z-20 mt-4 sm:mt-0 max-w-[270px]"
-              >
-                <motion.div
-                  animate={{ y: [0, -5, 0] }}
-                  transition={{
-                    duration: 5.5,
-                    repeat: Infinity,
-                    ease: 'easeInOut',
-                  }}
-                  className="rounded-2xl bg-[#FAF7F3] px-5 py-4 border border-[#D7C6B3] shadow-[0_18px_38px_-18px_rgba(33,26,20,0.22)]"
-                >
-                  <div className="flex items-center gap-3">
-                    <span className="h-2.5 w-2.5 shrink-0 rounded-full bg-[#C8A070]" />
-                    <p className="font-serif text-base font-medium leading-snug text-[#211A14]">
-                      Luxury Living, Thoughtfully Curated
-                    </p>
-                  </div>
-                </motion.div>
-              </motion.div>
-            </div>
+              <div className="flex items-center justify-between gap-4 px-7 py-5 bg-[#FAF7F3] border-t border-[#E8DCCF]">
+                <div className="flex items-center gap-3">
+                  <span className="h-2 w-2 shrink-0 rounded-full bg-[#C8A070]" />
+                  <p className="font-serif text-lg font-normal text-[#211A14]">
+                    Luxury Living, Thoughtfully Curated
+                  </p>
+                </div>
+                <span className="hidden sm:inline-block text-[10px] font-medium uppercase tracking-[0.24em] text-[#B08754]">
+                  JD Lavish
+                </span>
+              </div>
+            </motion.div>
           </div>
 
           {/* RIGHT SIDE */}
@@ -262,14 +181,8 @@ export default function AboutSection({ onEnquireClick, showBreadcrumb = false })
                   Who We Are
                 </span>
 
-                {/* Circular decorative element with gold border */}
-                <motion.div
-                  animate={{ rotate: 360 }}
-                  transition={{
-                    duration: 36,
-                    repeat: Infinity,
-                    ease: 'linear',
-                  }}
+                {/* Circular decorative element with gold border (kept upright and readable) */}
+                <div
                   aria-hidden="true"
                   className="hidden sm:flex h-16 w-16 shrink-0 items-center justify-center rounded-full border border-[#C8A070] bg-[#F3EBE4]"
                 >
@@ -278,7 +191,7 @@ export default function AboutSection({ onEnquireClick, showBreadcrumb = false })
                     <br />
                     Living
                   </span>
-                </motion.div>
+                </div>
               </div>
 
               <h2 className="mt-4 font-serif text-3xl sm:text-4xl lg:text-[2.75rem] font-normal leading-[1.12] text-[#211A14]">
