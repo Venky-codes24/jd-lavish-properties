@@ -2,7 +2,7 @@ import React from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { ArrowUpRight, Bath, BedDouble, MapPin, Maximize2 } from 'lucide-react';
 import { PROPERTY_CATEGORIES } from '../data/siteData';
-import { LUXURY_EASE, Reveal, SectionEyebrow } from './Reveal';
+import { LUXURY_EASE, Reveal } from './Reveal';
 
 export default function PropertiesSection({
   properties,
@@ -20,15 +20,16 @@ export default function PropertiesSection({
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8">
           <Reveal>
-            <SectionEyebrow>Featured Portfolio</SectionEyebrow>
-            <h2 className="font-serif text-4xl sm:text-5xl font-normal leading-[1.1] text-[#211A14]">
-              Explore Exceptional{' '}
-              <span className="italic text-[#C8A070]">Properties</span>
+            <span className="text-[11px] font-medium uppercase tracking-[0.26em] text-[#211A14]/65">
+              Featured Portfolio
+            </span>
+            <h2 className="mt-3 font-serif text-4xl sm:text-5xl font-normal leading-[1.1] text-[#211A14]">
+              Explore Exceptional Properties
             </h2>
           </Reveal>
 
           <Reveal delay={0.1}>
-            <p className="max-w-md text-sm leading-relaxed text-[#211A14]/70 font-light">
+            <p className="max-w-md text-sm leading-relaxed text-[#211A14]/75 font-light">
               A curated preview of signature residences, private villas, and
               commercial spaces. Illustrative listings shown ahead of live
               inventory integration.
@@ -36,13 +37,13 @@ export default function PropertiesSection({
           </Reveal>
         </div>
 
-        {/* Category Filters inside rounded pill container */}
+        {/* Category Filters */}
         <Reveal delay={0.15}>
           <div className="mt-10">
             <div
               role="tablist"
               aria-label="Property categories"
-              className="inline-flex flex-wrap items-center gap-1.5 rounded-3xl sm:rounded-full bg-[#FAF7F3] border border-[#C8A070]/40 p-1.5 shadow-[0_10px_24px_-16px_rgba(33,26,20,0.14)]"
+              className="inline-flex flex-wrap items-center gap-1.5 rounded-3xl sm:rounded-full bg-[#FAF7F3] border border-[#D7C6B3] p-1.5"
             >
               {PROPERTY_CATEGORIES.map((category) => {
                 const isActive = activeCategory === category;
@@ -92,30 +93,28 @@ export default function PropertiesSection({
                   delay: index * 0.05,
                   ease: LUXURY_EASE,
                 }}
-                whileHover={{ y: -5 }}
-                className="group flex flex-col rounded-[28px] rounded-tr-[56px] bg-[#FAF7F3] border border-[#C8A070]/40 hover:border-[#C8A070] shadow-[0_16px_38px_-20px_rgba(33,26,20,0.16)] p-2.5 transition-all duration-300"
+                whileHover={{ y: -4 }}
+                className="group flex flex-col overflow-hidden rounded-2xl bg-[#FAF7F3] border border-[#D7C6B3] hover:border-[#C8A070] shadow-[0_14px_32px_-18px_rgba(33,26,20,0.16)] transition-all duration-300"
               >
-                {/* Inner framed rounded image */}
-                <div className="relative overflow-hidden rounded-[22px] rounded-tr-[46px] aspect-[4/3] bg-[#211A14]">
+                <div className="relative overflow-hidden aspect-[4/3] bg-[#211A14]">
                   <img
                     src={property.image}
                     alt={property.name}
                     loading="lazy"
                     className="h-full w-full object-cover transition-transform duration-700 ease-luxury group-hover:scale-105"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#211A14]/60 via-transparent to-transparent opacity-80" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#211A14]/65 via-transparent to-transparent" />
 
-                  <span className="absolute top-4 left-4 rounded-full bg-[#FAF7F3]/95 px-3.5 py-1.5 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#211A14] border border-[#E8DCCF]">
+                  <span className="absolute top-4 left-4 rounded-full bg-[#FAF7F3]/95 px-3.5 py-1 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#211A14]">
                     {property.type}
                   </span>
 
-                  <span className="absolute bottom-4 left-4 font-serif text-2xl text-[#FAF7F3] tracking-wide">
+                  <span className="absolute bottom-4 left-5 font-serif text-2xl text-[#FAF7F3] tracking-wide">
                     {property.price}
                   </span>
                 </div>
 
-                {/* Details body */}
-                <div className="flex flex-1 flex-col justify-between p-5 pt-6">
+                <div className="flex flex-1 flex-col justify-between p-6">
                   <div>
                     <div className="flex items-center gap-1.5 text-xs text-[#211A14]/65 tracking-wide">
                       <MapPin className="h-3.5 w-3.5 text-[#C8A070] shrink-0" />
@@ -132,7 +131,7 @@ export default function PropertiesSection({
                   </div>
 
                   <div>
-                    <div className="mt-5 grid grid-cols-3 gap-2 rounded-2xl bg-[#F3EBE4] border border-[#E8DCCF] px-3.5 py-3 text-xs text-[#211A14]/80">
+                    <div className="mt-5 grid grid-cols-3 gap-2 border-y border-[#E8DCCF] py-3.5 text-xs text-[#211A14]/80">
                       <div className="flex items-center gap-1.5">
                         <BedDouble className="h-3.5 w-3.5 text-[#C8A070] shrink-0" />
                         <span className="truncate">
@@ -154,7 +153,7 @@ export default function PropertiesSection({
                     <button
                       type="button"
                       onClick={() => onViewProperty(property)}
-                      className="mt-5 w-full inline-flex items-center justify-between rounded-full bg-[#F3EBE4] border border-[#C8A070]/40 hover:border-[#211A14] hover:bg-[#211A14] hover:text-[#FAF7F3] px-5 py-3.5 text-xs font-medium uppercase tracking-[0.2em] text-[#211A14] transition-colors duration-300"
+                      className="mt-5 w-full inline-flex items-center justify-between rounded-full bg-[#F3EBE4] border border-[#D7C6B3] hover:border-[#211A14] hover:bg-[#211A14] hover:text-[#FAF7F3] px-5 py-3.5 text-xs font-medium uppercase tracking-[0.2em] text-[#211A14] transition-colors duration-300"
                     >
                       <span>View Property</span>
                       <ArrowUpRight className="h-4 w-4 text-[#C8A070]" />

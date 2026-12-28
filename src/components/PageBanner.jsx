@@ -8,84 +8,52 @@ export default function PageBanner({
   title,
   accentWord,
   subtitle,
-  image,
   crumbLabel,
 }) {
   return (
-    <section className="relative overflow-hidden bg-[#E8DCCF] pt-28 sm:pt-32 lg:pt-36 pb-6">
-      <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10">
-        <div className="relative overflow-hidden rounded-[32px] bg-[#FAF7F3] border border-[#C8A070]/45 shadow-[0_18px_40px_-22px_rgba(33,26,20,0.16)] p-7 sm:p-10 lg:p-12">
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute -bottom-16 -left-16 h-56 w-56 rounded-full bg-[#E7E6EF]/60 blur-2xl"
-          />
+    <section className="bg-[#FAF7F3] pt-32 pb-12 md:pt-40 md:pb-16 border-b border-[#D8C7B4]">
+      <div className="mx-auto max-w-7xl px-6 lg:px-10">
+        <motion.div
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5, ease: LUXURY_EASE }}
+          className="flex items-center gap-2.5 text-[11px] uppercase tracking-[0.22em] text-[#211A14]/60"
+        >
+          <Link to="/" className="hover:text-[#C8A070] transition-colors">
+            Home
+          </Link>
+          <span className="text-[#C8A070]">/</span>
+          <span className="text-[#211A14] font-medium">{crumbLabel}</span>
+        </motion.div>
 
-          <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-            <div className="lg:col-span-8">
-              <div className="flex flex-wrap items-center gap-3">
-                <motion.div
-                  initial={{ opacity: 0, y: 10 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.55, ease: LUXURY_EASE }}
-                  className="inline-flex items-center gap-2.5 rounded-full bg-[#E7E6EF] px-4 py-1.5"
-                >
-                  <span className="h-1.5 w-1.5 rounded-full bg-[#C8A070]" />
-                  <span className="text-[11px] font-medium uppercase tracking-[0.22em] text-[#211A14]">
-                    {eyebrow}
-                  </span>
-                </motion.div>
+        <div className="mt-6 flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+          <motion.div
+            initial={{ opacity: 0, y: 18 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, delay: 0.05, ease: LUXURY_EASE }}
+            className="max-w-3xl"
+          >
+            <span className="text-[11px] font-medium uppercase tracking-[0.26em] text-[#C8A070]">
+              {eyebrow}
+            </span>
+            <h1 className="mt-3 font-serif text-4xl sm:text-5xl lg:text-[3.75rem] font-normal leading-[1.06] text-[#211A14]">
+              {title}{' '}
+              {accentWord && (
+                <span className="italic text-[#B08754]">{accentWord}</span>
+              )}
+            </h1>
+          </motion.div>
 
-                <motion.div
-                  initial={{ opacity: 0, y: 10 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.55, delay: 0.05, ease: LUXURY_EASE }}
-                  className="inline-flex items-center gap-2 rounded-full bg-[#F3EBE4] border border-[#E8DCCF] px-4 py-1.5 text-[11px] uppercase tracking-[0.2em] text-[#211A14]/75"
-                >
-                  <Link to="/" className="hover:text-[#C8A070] transition-colors">
-                    Home
-                  </Link>
-                  <span className="text-[#C8A070]">/</span>
-                  <span className="font-medium text-[#211A14]">{crumbLabel}</span>
-                </motion.div>
-              </div>
-
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.75, delay: 0.08, ease: LUXURY_EASE }}
-                className="mt-6"
-              >
-                <h1 className="font-serif text-4xl sm:text-5xl lg:text-[3.6rem] font-normal leading-[1.08] text-[#211A14]">
-                  {title}{' '}
-                  {accentWord && (
-                    <span className="italic text-[#C8A070]">{accentWord}</span>
-                  )}
-                </h1>
-                {subtitle && (
-                  <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#211A14]/75 font-light">
-                    {subtitle}
-                  </p>
-                )}
-              </motion.div>
-            </div>
-
-            {image && (
-              <motion.div
-                initial={{ opacity: 0, y: 16 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.8, delay: 0.14, ease: LUXURY_EASE }}
-                className="lg:col-span-4 flex lg:justify-end"
-              >
-                <div className="w-full max-w-xs overflow-hidden rounded-[24px] rounded-tr-[56px] border border-[#C8A070]/40 bg-[#F3EBE4] p-2">
-                  <img
-                    src={image}
-                    alt={crumbLabel}
-                    className="h-36 sm:h-40 w-full rounded-[18px] rounded-tr-[46px] object-cover"
-                  />
-                </div>
-              </motion.div>
-            )}
-          </div>
+          {subtitle && (
+            <motion.p
+              initial={{ opacity: 0, y: 14 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.7, delay: 0.12, ease: LUXURY_EASE }}
+              className="max-w-md text-sm sm:text-base leading-relaxed text-[#211A14]/75 font-light"
+            >
+              {subtitle}
+            </motion.p>
+          )}
         </div>
       </div>
     </section>

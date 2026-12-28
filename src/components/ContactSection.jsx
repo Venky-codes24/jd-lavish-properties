@@ -76,10 +76,11 @@ export default function ContactSection({
           <div className="lg:col-span-5 flex flex-col justify-between gap-8">
             <div className="rounded-[32px] bg-[#FAF7F3] border border-[#C8A070]/45 shadow-[0_18px_40px_-22px_rgba(33,26,20,0.16)] p-8 sm:p-10">
               <Reveal>
-                <SectionEyebrow>Private Consultation</SectionEyebrow>
-                <h2 className="font-serif text-4xl sm:text-5xl font-normal leading-[1.1] text-[#211A14]">
-                  Let&rsquo;s Find Your{' '}
-                  <span className="italic text-[#C8A070]">Perfect Property</span>
+                <span className="text-[11px] font-medium uppercase tracking-[0.26em] text-[#C8A070]">
+                  Private Consultation
+                </span>
+                <h2 className="mt-3 font-serif text-4xl sm:text-5xl font-normal leading-[1.1] text-[#211A14]">
+                  Let&rsquo;s Find Your Perfect Property
                 </h2>
               </Reveal>
 
@@ -146,11 +147,11 @@ export default function ContactSection({
             </div>
 
             <Reveal delay={0.25}>
-              <div className="rounded-[28px] bg-[#211A14] p-7 text-[#FAF7F3] border border-[#C8A070]/25">
-                <span className="inline-block rounded-full bg-[#C8A070]/15 px-3 py-1 text-[10px] uppercase tracking-[0.24em] text-[#C8A070]">
+              <div className="rounded-3xl bg-[#211A14] p-8 text-[#FAF7F3]">
+                <span className="text-[10px] uppercase tracking-[0.24em] text-[#C8A070]">
                   Private Appointments
                 </span>
-                <p className="mt-3 font-serif text-xl text-[#FAF7F3]">
+                <p className="mt-2.5 font-serif text-xl text-[#FAF7F3]">
                   Discreet viewings &amp; bespoke advisory by scheduled
                   appointment.
                 </p>

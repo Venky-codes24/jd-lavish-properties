@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Expand, X } from 'lucide-react';
 import { GALLERY_ITEMS } from '../data/siteData';
-import { LUXURY_EASE, Reveal, SectionEyebrow } from './Reveal';
+import { LUXURY_EASE, Reveal } from './Reveal';
 
 export default function GallerySection() {
   const [selectedItem, setSelectedItem] = useState(null);
@@ -21,37 +21,37 @@ export default function GallerySection() {
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8">
           <Reveal>
-            <SectionEyebrow>Architectural Perspectives</SectionEyebrow>
-            <h2 className="font-serif text-4xl sm:text-5xl font-normal leading-[1.1] text-[#211A14]">
-              A Curated Visual{' '}
-              <span className="italic text-[#C8A070]">Gallery</span>
+            <span className="text-[11px] font-medium uppercase tracking-[0.26em] text-[#211A14]/65">
+              Architectural Perspectives
+            </span>
+            <h2 className="mt-3 font-serif text-4xl sm:text-5xl font-normal leading-[1.1] text-[#211A14]">
+              A Curated Visual Gallery
             </h2>
           </Reveal>
 
           <Reveal delay={0.1}>
-            <p className="max-w-md text-sm leading-relaxed text-[#211A14]/70 font-light">
+            <p className="max-w-md text-sm leading-relaxed text-[#211A14]/75 font-light">
               Villas, sculpted interiors, contemporary architecture, and serene
               landscapes captured through an editorial lens.
             </p>
           </Reveal>
         </div>
 
-        {/* Asymmetrical editorial grid with soft rounded frames */}
         <div className="mt-12 grid grid-cols-1 md:grid-cols-12 gap-6">
           {GALLERY_ITEMS.map((item, idx) => (
             <motion.button
               key={item.id}
               type="button"
               onClick={() => setSelectedItem(item)}
-              initial={{ opacity: 0, y: 24 }}
+              initial={{ opacity: 0, y: 22 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.14 }}
               transition={{
                 duration: 0.75,
-                delay: idx * 0.06,
+                delay: idx * 0.05,
                 ease: LUXURY_EASE,
               }}
-              className={`group relative overflow-hidden rounded-[28px] border border-[#E8DCCF] hover:border-[#C8A070] bg-[#211A14] text-left focus:outline-none transition-colors duration-300 ${item.layout}`}
+              className={`group relative overflow-hidden rounded-2xl bg-[#211A14] shadow-[0_14px_30px_-18px_rgba(33,26,20,0.25)] text-left focus:outline-none ${item.layout}`}
             >
               <img
                 src={item.image}
@@ -72,10 +72,10 @@ export default function GallerySection() {
               </div>
 
               <div className="absolute bottom-0 inset-x-0 p-6">
-                <span className="inline-block rounded-full bg-[#211A14]/70 border border-[#C8A070]/35 px-3 py-1 text-[10px] font-medium uppercase tracking-[0.22em] text-[#C8A070]">
+                <span className="text-[10px] font-medium uppercase tracking-[0.22em] text-[#C8A070]">
                   {item.category}
                 </span>
-                <h3 className="mt-2 font-serif text-2xl text-[#FAF7F3]">
+                <h3 className="mt-1.5 font-serif text-2xl text-[#FAF7F3]">
                   {item.title}
                 </h3>
                 <p className="mt-1 text-xs text-[#E8DCCF]/80 font-light">
@@ -107,7 +107,7 @@ export default function GallerySection() {
               exit={{ opacity: 0, scale: 0.97 }}
               transition={{ duration: 0.35, ease: LUXURY_EASE }}
               onClick={(e) => e.stopPropagation()}
-              className="relative max-w-5xl w-full rounded-[28px] bg-[#211A14] border border-[#C8A070]/35 overflow-hidden"
+              className="relative max-w-5xl w-full rounded-3xl bg-[#211A14] border border-[#C8A070]/35 overflow-hidden"
             >
               <button
                 type="button"

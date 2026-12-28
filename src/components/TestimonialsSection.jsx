@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { ChevronLeft, ChevronRight, Quote } from 'lucide-react';
 import { TESTIMONIAL_PLACEHOLDERS } from '../data/siteData';
-import { LUXURY_EASE, Reveal, SectionEyebrow } from './Reveal';
+import { LUXURY_EASE, Reveal } from './Reveal';
 
 export default function TestimonialsSection() {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -22,24 +22,30 @@ export default function TestimonialsSection() {
   const current = TESTIMONIAL_PLACEHOLDERS[activeIndex];
 
   return (
-    <section id="testimonials" className="bg-[#E8DCCF] py-16 md:py-24">
-      <div className="mx-auto max-w-5xl px-6 lg:px-10 text-center">
+    <section
+      id="testimonials"
+      className="bg-[#FAF7F3] py-20 md:py-24 border-t border-[#D8C7B4]"
+    >
+      <div className="mx-auto max-w-4xl px-6 lg:px-10 text-center">
         <Reveal>
-          <SectionEyebrow centered>Client Perspectives</SectionEyebrow>
-          <h2 className="font-serif text-4xl sm:text-5xl font-normal leading-[1.1] text-[#211A14]">
-            What Our Clients <span className="italic text-[#C8A070]">Say</span>
+          <span className="text-[11px] font-medium uppercase tracking-[0.26em] text-[#C8A070]">
+            Client Perspectives
+          </span>
+          <h2 className="mt-3 font-serif text-4xl sm:text-5xl font-normal leading-[1.1] text-[#211A14]">
+            What Our Clients Say
           </h2>
-          <p className="mt-4 text-xs uppercase tracking-[0.22em] text-[#211A14]/55">
-            Sample placeholder cards ready for verified client feedback
+          <p className="mt-3 text-xs uppercase tracking-[0.2em] text-[#211A14]/50">
+            Placeholder cards prepared for verified client feedback
           </p>
         </Reveal>
 
-        <div className="mt-12 relative rounded-[32px] border border-[#C8A070]/45 bg-[#FAF7F3] shadow-[0_18px_40px_-22px_rgba(33,26,20,0.16)] px-6 py-12 sm:px-14 sm:py-16">
-          <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-[#F3EBE4] border border-[#C8A070]/50 text-[#C8A070]">
-            <Quote className="h-5 w-5 stroke-[1.5]" />
-          </div>
+        <div className="mt-12 relative rounded-3xl border border-[#D7C6B3] bg-[#F3EBE4] px-6 py-12 sm:px-14 sm:py-14">
+          <Quote
+            className="mx-auto h-7 w-7 text-[#C8A070]"
+            strokeWidth={1.35}
+          />
 
-          <div className="mt-8 min-h-[150px] flex items-center justify-center">
+          <div className="mt-6 min-h-[140px] flex items-center justify-center">
             <AnimatePresence mode="wait">
               <motion.div
                 key={current.id}
@@ -47,17 +53,17 @@ export default function TestimonialsSection() {
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -12 }}
                 transition={{ duration: 0.45, ease: LUXURY_EASE }}
-                className="max-w-3xl"
+                className="max-w-2xl"
               >
                 <p className="font-serif text-2xl sm:text-3xl leading-relaxed text-[#211A14] italic font-normal">
                   &ldquo;{current.quote}&rdquo;
                 </p>
 
-                <div className="mt-8">
+                <div className="mt-7">
                   <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#211A14]">
                     {current.author}
                   </p>
-                  <p className="mt-1 text-xs tracking-[0.16em] text-[#C8A070] uppercase">
+                  <p className="mt-1 text-xs tracking-[0.16em] text-[#B08754] uppercase">
                     {current.role}
                   </p>
                 </div>
@@ -65,12 +71,12 @@ export default function TestimonialsSection() {
             </AnimatePresence>
           </div>
 
-          <div className="mt-10 flex items-center justify-center gap-6">
+          <div className="mt-9 flex items-center justify-center gap-6">
             <button
               type="button"
               onClick={handlePrev}
               aria-label="Previous testimonial placeholder"
-              className="flex h-10 w-10 items-center justify-center rounded-full bg-[#F3EBE4] border border-[#C8A070]/40 text-[#211A14] hover:border-[#C8A070] hover:bg-[#211A14] hover:text-[#FAF7F3] transition-colors"
+              className="flex h-10 w-10 items-center justify-center rounded-full bg-[#FAF7F3] border border-[#D7C6B3] text-[#211A14] hover:border-[#C8A070] hover:bg-[#211A14] hover:text-[#FAF7F3] transition-colors"
             >
               <ChevronLeft className="h-4 w-4" />
             </button>
@@ -95,7 +101,7 @@ export default function TestimonialsSection() {
               type="button"
               onClick={handleNext}
               aria-label="Next testimonial placeholder"
-              className="flex h-10 w-10 items-center justify-center rounded-full bg-[#F3EBE4] border border-[#C8A070]/40 text-[#211A14] hover:border-[#C8A070] hover:bg-[#211A14] hover:text-[#FAF7F3] transition-colors"
+              className="flex h-10 w-10 items-center justify-center rounded-full bg-[#FAF7F3] border border-[#D7C6B3] text-[#211A14] hover:border-[#C8A070] hover:bg-[#211A14] hover:text-[#FAF7F3] transition-colors"
             >
               <ChevronRight className="h-4 w-4" />
             </button>
