@@ -16,7 +16,7 @@ export default function PropertiesSection({
       : properties.filter((item) => item.type === activeCategory);
 
   return (
-    <section id="properties" className="bg-[#FAF7F3] py-16 md:py-24">
+    <section id="properties" className="bg-[#E8DCCF] py-16 md:py-24">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8">
           <Reveal>
@@ -42,7 +42,7 @@ export default function PropertiesSection({
             <div
               role="tablist"
               aria-label="Property categories"
-              className="inline-flex flex-wrap items-center gap-1.5 rounded-3xl sm:rounded-full bg-[#F3EBE4] border border-[#E8DCCF] p-1.5"
+              className="inline-flex flex-wrap items-center gap-1.5 rounded-3xl sm:rounded-full bg-[#FAF7F3] border border-[#C8A070]/40 p-1.5 shadow-[0_10px_24px_-16px_rgba(33,26,20,0.14)]"
             >
               {PROPERTY_CATEGORIES.map((category) => {
                 const isActive = activeCategory === category;
@@ -93,7 +93,7 @@ export default function PropertiesSection({
                   ease: LUXURY_EASE,
                 }}
                 whileHover={{ y: -5 }}
-                className="group flex flex-col rounded-[28px] rounded-tr-[56px] bg-[#F3EBE4]/75 border border-[#E8DCCF] hover:border-[#C8A070] p-2.5 transition-colors duration-400"
+                className="group flex flex-col rounded-[28px] rounded-tr-[56px] bg-[#FAF7F3] border border-[#C8A070]/40 hover:border-[#C8A070] shadow-[0_16px_38px_-20px_rgba(33,26,20,0.16)] p-2.5 transition-all duration-300"
               >
                 {/* Inner framed rounded image */}
                 <div className="relative overflow-hidden rounded-[22px] rounded-tr-[46px] aspect-[4/3] bg-[#211A14]">
@@ -132,7 +132,7 @@ export default function PropertiesSection({
                   </div>
 
                   <div>
-                    <div className="mt-5 grid grid-cols-3 gap-2 rounded-2xl bg-[#FAF7F3] border border-[#E8DCCF] px-3.5 py-3 text-xs text-[#211A14]/80">
+                    <div className="mt-5 grid grid-cols-3 gap-2 rounded-2xl bg-[#F3EBE4] border border-[#E8DCCF] px-3.5 py-3 text-xs text-[#211A14]/80">
                       <div className="flex items-center gap-1.5">
                         <BedDouble className="h-3.5 w-3.5 text-[#C8A070] shrink-0" />
                         <span className="truncate">
@@ -154,7 +154,7 @@ export default function PropertiesSection({
                     <button
                       type="button"
                       onClick={() => onViewProperty(property)}
-                      className="mt-5 w-full inline-flex items-center justify-between rounded-full bg-[#FAF7F3] border border-[#E8DCCF] hover:border-[#211A14] hover:bg-[#211A14] hover:text-[#FAF7F3] px-5 py-3.5 text-xs font-medium uppercase tracking-[0.2em] text-[#211A14] transition-colors duration-300"
+                      className="mt-5 w-full inline-flex items-center justify-between rounded-full bg-[#F3EBE4] border border-[#C8A070]/40 hover:border-[#211A14] hover:bg-[#211A14] hover:text-[#FAF7F3] px-5 py-3.5 text-xs font-medium uppercase tracking-[0.2em] text-[#211A14] transition-colors duration-300"
                     >
                       <span>View Property</span>
                       <ArrowUpRight className="h-4 w-4 text-[#C8A070]" />

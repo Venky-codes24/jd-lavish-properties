@@ -48,7 +48,7 @@ export default function Navbar() {
           scrolled
             ? 'bg-[#211A14]/95 border-b border-[#C8A070]/25 py-3.5 shadow-[0_10px_30px_-15px_rgba(33,26,20,0.45)]'
             : isLightBanner
-              ? 'bg-[#FAF7F3]/90 border-b border-[#E8DCCF]/80 py-4 md:py-5'
+              ? 'bg-[#FAF7F3]/95 border-b border-[#C8A070]/35 py-4 md:py-5 shadow-[0_8px_24px_-16px_rgba(33,26,20,0.14)]'
               : 'bg-transparent border-b border-transparent py-5 md:py-6'
         }`}
       >

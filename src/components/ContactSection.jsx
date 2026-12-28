@@ -68,13 +68,13 @@ export default function ContactSection({
     <section
       id="contact"
       ref={sectionRef}
-      className="scroll-mt-24 bg-[#FAF7F3] py-16 md:py-24"
+      className="scroll-mt-24 bg-[#E8DCCF] py-16 md:py-24"
     >
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
           {/* Left column: Private Office details */}
           <div className="lg:col-span-5 flex flex-col justify-between gap-8">
-            <div className="rounded-[32px] bg-[#F3EBE4]/85 border border-[#E8DCCF] p-8 sm:p-10">
+            <div className="rounded-[32px] bg-[#FAF7F3] border border-[#C8A070]/45 shadow-[0_18px_40px_-22px_rgba(33,26,20,0.16)] p-8 sm:p-10">
               <Reveal>
                 <SectionEyebrow>Private Consultation</SectionEyebrow>
                 <h2 className="font-serif text-4xl sm:text-5xl font-normal leading-[1.1] text-[#211A14]">
@@ -95,7 +95,7 @@ export default function ContactSection({
               <Reveal delay={0.2}>
                 <div className="mt-10 space-y-6 border-t border-[#E8DCCF] pt-8">
                   <div className="flex items-start gap-4">
-                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#FAF7F3] border border-[#C8A070]/50 text-[#C8A070]">
+                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#F3EBE4] border border-[#C8A070]/50 text-[#C8A070]">
                       <Phone className="h-4 w-4 stroke-[1.5]" />
                     </span>
                     <div>
@@ -112,7 +112,7 @@ export default function ContactSection({
                   </div>
 
                   <div className="flex items-start gap-4">
-                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#FAF7F3] border border-[#C8A070]/50 text-[#C8A070]">
+                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#F3EBE4] border border-[#C8A070]/50 text-[#C8A070]">
                       <Mail className="h-4 w-4 stroke-[1.5]" />
                     </span>
                     <div>
@@ -129,7 +129,7 @@ export default function ContactSection({
                   </div>
 
                   <div className="flex items-start gap-4">
-                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#FAF7F3] border border-[#C8A070]/50 text-[#C8A070]">
+                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#F3EBE4] border border-[#C8A070]/50 text-[#C8A070]">
                       <MapPin className="h-4 w-4 stroke-[1.5]" />
                     </span>
                     <div>
@@ -161,7 +161,7 @@ export default function ContactSection({
           {/* Right column: Enquiry Form */}
           <div className="lg:col-span-7">
             <Reveal delay={0.12}>
-              <div className="rounded-[32px] bg-[#F3EBE4]/70 border border-[#E8DCCF] p-8 sm:p-12">
+              <div className="rounded-[32px] bg-[#FAF7F3] border border-[#C8A070]/45 shadow-[0_18px_40px_-22px_rgba(33,26,20,0.16)] p-8 sm:p-12">
                 {submitted ? (
                   <motion.div
                     initial={{ opacity: 0, y: 12 }}
@@ -227,7 +227,7 @@ export default function ContactSection({
                           value={formData.fullName}
                           onChange={handleChange}
                           placeholder="Your full name"
-                          className="w-full rounded-2xl border border-[#E8DCCF] bg-[#FAF7F3] px-4 py-3.5 text-sm text-[#211A14] placeholder:text-[#211A14]/40 focus:border-[#C8A070] focus:outline-none transition-colors"
+                          className="w-full rounded-2xl border border-[#DFD0C0] bg-[#F3EBE4]/60 px-4 py-3.5 text-sm text-[#211A14] placeholder:text-[#211A14]/40 focus:border-[#C8A070] focus:bg-[#FAF7F3] focus:outline-none transition-colors"
                         />
                       </div>
 
@@ -246,7 +246,7 @@ export default function ContactSection({
                           value={formData.email}
                           onChange={handleChange}
                           placeholder="name@example.com"
-                          className="w-full rounded-2xl border border-[#E8DCCF] bg-[#FAF7F3] px-4 py-3.5 text-sm text-[#211A14] placeholder:text-[#211A14]/40 focus:border-[#C8A070] focus:outline-none transition-colors"
+                          className="w-full rounded-2xl border border-[#DFD0C0] bg-[#F3EBE4]/60 px-4 py-3.5 text-sm text-[#211A14] placeholder:text-[#211A14]/40 focus:border-[#C8A070] focus:bg-[#FAF7F3] focus:outline-none transition-colors"
                         />
                       </div>
                     </div>
@@ -267,7 +267,7 @@ export default function ContactSection({
                           value={formData.phone}
                           onChange={handleChange}
                           placeholder="+1 (000) 000-0000"
-                          className="w-full rounded-2xl border border-[#E8DCCF] bg-[#FAF7F3] px-4 py-3.5 text-sm text-[#211A14] placeholder:text-[#211A14]/40 focus:border-[#C8A070] focus:outline-none transition-colors"
+                          className="w-full rounded-2xl border border-[#DFD0C0] bg-[#F3EBE4]/60 px-4 py-3.5 text-sm text-[#211A14] placeholder:text-[#211A14]/40 focus:border-[#C8A070] focus:bg-[#FAF7F3] focus:outline-none transition-colors"
                         />
                       </div>
 
@@ -283,7 +283,7 @@ export default function ContactSection({
                           name="interest"
                           value={formData.interest}
                           onChange={handleChange}
-                          className="w-full rounded-2xl border border-[#E8DCCF] bg-[#FAF7F3] px-4 py-3.5 text-sm text-[#211A14] focus:border-[#C8A070] focus:outline-none transition-colors"
+                          className="w-full rounded-2xl border border-[#DFD0C0] bg-[#F3EBE4]/60 px-4 py-3.5 text-sm text-[#211A14] focus:border-[#C8A070] focus:bg-[#FAF7F3] focus:outline-none transition-colors"
                         >
                           {INTEREST_OPTIONS.map((option) => (
                             <option key={option} value={option}>
@@ -309,7 +309,7 @@ export default function ContactSection({
                         value={formData.message}
                         onChange={handleChange}
                         placeholder="Tell us about your preferred locations, architectural style, or consultation goals..."
-                        className="w-full rounded-2xl border border-[#E8DCCF] bg-[#FAF7F3] px-4 py-3.5 text-sm text-[#211A14] placeholder:text-[#211A14]/40 focus:border-[#C8A070] focus:outline-none transition-colors resize-y"
+                        className="w-full rounded-2xl border border-[#DFD0C0] bg-[#F3EBE4]/60 px-4 py-3.5 text-sm text-[#211A14] placeholder:text-[#211A14]/40 focus:border-[#C8A070] focus:bg-[#FAF7F3] focus:outline-none transition-colors resize-y"
                       />
                     </div>
 

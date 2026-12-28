@@ -11,7 +11,7 @@ const BRAND_VALUES = [
     description:
       'Discover distinctive properties selected for their quality and appeal.',
     icon: Gem,
-    accentBg: 'bg-[#F3EBE4]',
+    accentBg: 'bg-[#FAF7F3]',
     gridClass: 'lg:col-span-7 rounded-[28px] rounded-tr-[64px]',
   },
   {
@@ -20,7 +20,7 @@ const BRAND_VALUES = [
     description:
       'Experience property assistance aligned with your requirements.',
     icon: Compass,
-    accentBg: 'bg-[#E7E6EF]/75',
+    accentBg: 'bg-[#E7E6EF]',
     gridClass: 'lg:col-span-5 lg:translate-y-6 rounded-[28px] rounded-bl-[56px]',
   },
   {
@@ -29,7 +29,7 @@ const BRAND_VALUES = [
     description:
       'We believe in transparent communication and lasting relationships.',
     icon: Handshake,
-    accentBg: 'bg-[#FAF7F3]',
+    accentBg: 'bg-[#F3EBE4]',
     gridClass: 'lg:col-span-5 rounded-[28px] rounded-tl-[56px]',
   },
   {
@@ -37,7 +37,7 @@ const BRAND_VALUES = [
     title: 'Exceptional Experience',
     description: 'A thoughtful approach to every property journey.',
     icon: Sparkles,
-    accentBg: 'bg-[#F3EBE4]',
+    accentBg: 'bg-[#FAF7F3]',
     gridClass: 'lg:col-span-7 lg:translate-y-6 rounded-[28px] rounded-br-[64px]',
   },
 ];
@@ -55,23 +55,23 @@ export default function AboutSection({ onEnquireClick, showBreadcrumb = false })
   return (
     <section
       id="about"
-      className={`relative overflow-hidden bg-[#FAF7F3] ${
+      className={`relative overflow-hidden bg-[#E8DCCF] ${
         showBreadcrumb ? 'pt-32 sm:pt-36 lg:pt-40 pb-20 lg:pb-28' : 'py-20 sm:py-24 lg:py-32'
       }`}
     >
       {/* Soft lavender & warm cream ambient shapes */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-24 right-0 h-[420px] w-[420px] rounded-full bg-[#E7E6EF]/75 blur-3xl"
+        className="pointer-events-none absolute -top-24 right-0 h-[420px] w-[420px] rounded-full bg-[#E7E6EF]/65 blur-3xl"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute top-1/3 -left-24 h-80 w-80 rounded-full bg-[#F3EBE4] blur-2xl"
+        className="pointer-events-none absolute top-1/3 -left-24 h-80 w-80 rounded-full bg-[#FAF7F3]/50 blur-2xl"
       />
 
       <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10">
         {/* Top Editorial Header (NexDentyfy-inspired split header composition) */}
-        <div className="rounded-[32px] bg-[#F3EBE4]/75 p-7 sm:p-10 lg:p-12 border border-[#E8DCCF]/80">
+        <div className="rounded-[32px] bg-[#FAF7F3] p-7 sm:p-10 lg:p-12 border border-[#C8A070]/45 shadow-[0_18px_40px_-22px_rgba(33,26,20,0.16)]">
           <div className="flex flex-wrap items-center justify-between gap-4">
             <motion.div
               initial={{ opacity: 0, y: 12 }}
@@ -152,10 +152,10 @@ export default function AboutSection({ onEnquireClick, showBreadcrumb = false })
                 className="absolute top-0 left-0 h-44 w-44 sm:h-56 sm:w-56 rounded-[40px] rounded-tl-[88px] bg-[#E7E6EF]"
               />
 
-              {/* Warm cream overlapping shape bottom right */}
+              {/* Warm ivory overlapping shape bottom right */}
               <div
                 aria-hidden="true"
-                className="absolute bottom-2 right-0 h-48 w-52 sm:h-60 sm:w-64 rounded-[36px] rounded-br-[88px] bg-[#F3EBE4] border border-[#E8DCCF]"
+                className="absolute bottom-2 right-0 h-48 w-52 sm:h-60 sm:w-64 rounded-[36px] rounded-br-[88px] bg-[#FAF7F3] border border-[#C8A070]/40"
               />
 
               {/* Small gold decorative line */}
@@ -270,7 +270,7 @@ export default function AboutSection({ onEnquireClick, showBreadcrumb = false })
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.8, delay: 0.1, ease: LUXURY_EASE }}
-              className="flex-1 rounded-[32px] bg-[#F3EBE4] border border-[#E8DCCF] p-8 sm:p-10 flex flex-col justify-between"
+              className="flex-1 rounded-[32px] bg-[#FAF7F3] border border-[#C8A070]/45 shadow-[0_18px_40px_-22px_rgba(33,26,20,0.16)] p-8 sm:p-10 flex flex-col justify-between"
             >
               <div>
                 <div className="flex items-center justify-between gap-4">
@@ -353,7 +353,7 @@ export default function AboutSection({ onEnquireClick, showBreadcrumb = false })
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.7, delay: 0.16, ease: LUXURY_EASE }}
-                className="rounded-[24px] bg-[#E7E6EF]/70 border border-[#E8DCCF] p-6"
+                className="rounded-[24px] bg-[#E7E6EF] border border-[#C8A070]/40 shadow-[0_14px_30px_-20px_rgba(33,26,20,0.14)] p-6"
               >
                 <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#C8A070]">
                   Architectural Eye
@@ -372,7 +372,7 @@ export default function AboutSection({ onEnquireClick, showBreadcrumb = false })
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.7, delay: 0.22, ease: LUXURY_EASE }}
-                className="rounded-[24px] bg-[#FAF7F3] border border-[#E8DCCF] p-6"
+                className="rounded-[24px] bg-[#FAF7F3] border border-[#C8A070]/40 shadow-[0_14px_30px_-20px_rgba(33,26,20,0.14)] p-6"
               >
                 <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#C8A070]">
                   Client-First Ethos
@@ -440,11 +440,11 @@ export default function AboutSection({ onEnquireClick, showBreadcrumb = false })
                     ease: LUXURY_EASE,
                   }}
                   whileHover={{ y: -6 }}
-                  className={`${item.gridClass} group ${item.accentBg} border border-[#E8DCCF]/85 p-8 sm:p-9 flex flex-col justify-between transition-colors duration-300 hover:border-[#C8A070]`}
+                  className={`${item.gridClass} group ${item.accentBg} border border-[#C8A070]/40 shadow-[0_16px_36px_-22px_rgba(33,26,20,0.15)] p-8 sm:p-9 flex flex-col justify-between transition-colors duration-300 hover:border-[#C8A070]`}
                 >
                   <div>
                     <div className="flex items-center justify-between">
-                      <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#FAF7F3] border border-[#C8A070]/45 text-[#C8A070] group-hover:bg-[#211A14] group-hover:border-[#211A14] transition-colors duration-300">
+                      <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#F3EBE4] border border-[#C8A070]/45 text-[#C8A070] group-hover:bg-[#211A14] group-hover:border-[#211A14] transition-colors duration-300">
                         <Icon className="h-5 w-5" strokeWidth={1.4} />
                       </span>
                       <span className="font-serif text-2xl text-[#211A14]/30 group-hover:text-[#C8A070] transition-colors">

@@ -25,7 +25,7 @@ export default function ServicesPage() {
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
       transition={{ duration: 0.45, ease: LUXURY_EASE }}
-      className="bg-[#FAF7F3]"
+      className="bg-[#E8DCCF]"
     >
       <PageBanner
         eyebrow="Advisory & Representation"
@@ -38,7 +38,7 @@ export default function ServicesPage() {
 
       <ServicesSection onSelectService={handleSelectService} />
 
-      <section className="bg-[#FAF7F3] pb-20 md:pb-24">
+      <section className="bg-[#E8DCCF] pb-20 md:pb-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-10">
           <Reveal>
             <div className="rounded-[36px] bg-[#211A14] px-8 py-14 sm:px-14 text-center text-[#FAF7F3] border border-[#C8A070]/25">

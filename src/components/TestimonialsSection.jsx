@@ -22,7 +22,7 @@ export default function TestimonialsSection() {
   const current = TESTIMONIAL_PLACEHOLDERS[activeIndex];
 
   return (
-    <section id="testimonials" className="bg-[#FAF7F3] py-16 md:py-24">
+    <section id="testimonials" className="bg-[#E8DCCF] py-16 md:py-24">
       <div className="mx-auto max-w-5xl px-6 lg:px-10 text-center">
         <Reveal>
           <SectionEyebrow centered>Client Perspectives</SectionEyebrow>
@@ -34,8 +34,8 @@ export default function TestimonialsSection() {
           </p>
         </Reveal>
 
-        <div className="mt-12 relative rounded-[32px] border border-[#E8DCCF] bg-[#F3EBE4]/85 px-6 py-12 sm:px-14 sm:py-16">
-          <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-[#FAF7F3] border border-[#C8A070]/50 text-[#C8A070]">
+        <div className="mt-12 relative rounded-[32px] border border-[#C8A070]/45 bg-[#FAF7F3] shadow-[0_18px_40px_-22px_rgba(33,26,20,0.16)] px-6 py-12 sm:px-14 sm:py-16">
+          <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-[#F3EBE4] border border-[#C8A070]/50 text-[#C8A070]">
             <Quote className="h-5 w-5 stroke-[1.5]" />
           </div>
 
@@ -70,7 +70,7 @@ export default function TestimonialsSection() {
               type="button"
               onClick={handlePrev}
               aria-label="Previous testimonial placeholder"
-              className="flex h-10 w-10 items-center justify-center rounded-full bg-[#FAF7F3] border border-[#E8DCCF] text-[#211A14] hover:border-[#C8A070] hover:bg-[#211A14] hover:text-[#FAF7F3] transition-colors"
+              className="flex h-10 w-10 items-center justify-center rounded-full bg-[#F3EBE4] border border-[#C8A070]/40 text-[#211A14] hover:border-[#C8A070] hover:bg-[#211A14] hover:text-[#FAF7F3] transition-colors"
             >
               <ChevronLeft className="h-4 w-4" />
             </button>
@@ -95,7 +95,7 @@ export default function TestimonialsSection() {
               type="button"
               onClick={handleNext}
               aria-label="Next testimonial placeholder"
-              className="flex h-10 w-10 items-center justify-center rounded-full bg-[#FAF7F3] border border-[#E8DCCF] text-[#211A14] hover:border-[#C8A070] hover:bg-[#211A14] hover:text-[#FAF7F3] transition-colors"
+              className="flex h-10 w-10 items-center justify-center rounded-full bg-[#F3EBE4] border border-[#C8A070]/40 text-[#211A14] hover:border-[#C8A070] hover:bg-[#211A14] hover:text-[#FAF7F3] transition-colors"
             >
               <ChevronRight className="h-4 w-4" />
             </button>

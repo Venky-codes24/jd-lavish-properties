@@ -17,7 +17,7 @@ export default function GallerySection() {
   }, [selectedItem]);
 
   return (
-    <section id="gallery" className="bg-[#FAF7F3] py-16 md:py-24">
+    <section id="gallery" className="bg-[#E8DCCF] py-16 md:py-24">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8">
           <Reveal>

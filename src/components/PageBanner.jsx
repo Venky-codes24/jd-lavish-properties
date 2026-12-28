@@ -12,18 +12,12 @@ export default function PageBanner({
   crumbLabel,
 }) {
   return (
-    <section className="relative overflow-hidden bg-[#FAF7F3] pt-28 sm:pt-32 lg:pt-36 pb-6">
-      {/* Subtle lavender & warm cream ambient shapes */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -top-24 right-0 h-80 w-80 rounded-full bg-[#E7E6EF]/80 blur-3xl"
-      />
-
+    <section className="relative overflow-hidden bg-[#E8DCCF] pt-28 sm:pt-32 lg:pt-36 pb-6">
       <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10">
-        <div className="relative overflow-hidden rounded-[32px] bg-[#F3EBE4]/85 border border-[#E8DCCF] p-7 sm:p-10 lg:p-12">
+        <div className="relative overflow-hidden rounded-[32px] bg-[#FAF7F3] border border-[#C8A070]/45 shadow-[0_18px_40px_-22px_rgba(33,26,20,0.16)] p-7 sm:p-10 lg:p-12">
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute -bottom-16 -left-16 h-56 w-56 rounded-full bg-[#E7E6EF]/65 blur-2xl"
+            className="pointer-events-none absolute -bottom-16 -left-16 h-56 w-56 rounded-full bg-[#E7E6EF]/60 blur-2xl"
           />
 
           <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
@@ -45,7 +39,7 @@ export default function PageBanner({
                   initial={{ opacity: 0, y: 10 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.55, delay: 0.05, ease: LUXURY_EASE }}
-                  className="inline-flex items-center gap-2 rounded-full bg-[#FAF7F3] border border-[#E8DCCF] px-4 py-1.5 text-[11px] uppercase tracking-[0.2em] text-[#211A14]/70"
+                  className="inline-flex items-center gap-2 rounded-full bg-[#F3EBE4] border border-[#E8DCCF] px-4 py-1.5 text-[11px] uppercase tracking-[0.2em] text-[#211A14]/75"
                 >
                   <Link to="/" className="hover:text-[#C8A070] transition-colors">
                     Home
@@ -82,7 +76,7 @@ export default function PageBanner({
                 transition={{ duration: 0.8, delay: 0.14, ease: LUXURY_EASE }}
                 className="lg:col-span-4 flex lg:justify-end"
               >
-                <div className="w-full max-w-xs overflow-hidden rounded-[24px] rounded-tr-[56px] border border-[#E8DCCF] bg-[#FAF7F3] p-2">
+                <div className="w-full max-w-xs overflow-hidden rounded-[24px] rounded-tr-[56px] border border-[#C8A070]/40 bg-[#F3EBE4] p-2">
                   <img
                     src={image}
                     alt={crumbLabel}

@@ -6,7 +6,7 @@ import { LUXURY_EASE, Reveal, SectionEyebrow } from './Reveal';
 
 export default function ServicesSection({ onSelectService }) {
   return (
-    <section id="services" className="bg-[#FAF7F3] py-16 md:py-24">
+    <section id="services" className="bg-[#E8DCCF] py-16 md:py-24">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8">
           <Reveal>

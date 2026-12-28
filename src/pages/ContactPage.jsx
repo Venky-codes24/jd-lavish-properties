@@ -16,7 +16,7 @@ export default function ContactPage() {
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       transition={{ duration: 0.4, ease: LUXURY_EASE }}
-      className="bg-[#FAF7F3]"
+      className="bg-[#E8DCCF]"
     >
       <PageBanner
         eyebrow="Private Office"

@@ -60,9 +60,8 @@ export default function HomePage() {
     <motion.div
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
-      exit={{ opacity: 0 }}
-      transition={{ duration: 0.45, ease: LUXURY_EASE }}
-      className="bg-[#FAF7F3]"
+      transition={{ duration: 0.4, ease: LUXURY_EASE }}
+      className="bg-[#E8DCCF]"
     >
       <Hero
         onExploreClick={() => navigate('/properties')}
@@ -80,15 +79,10 @@ export default function HomePage() {
       {/* Concise Homepage Welcome & Destination Overview */}
       <section
         id="highlights"
-        className="relative overflow-hidden bg-[#FAF7F3] py-24 md:py-28"
+        className="relative overflow-hidden bg-[#E8DCCF] py-20 md:py-24"
       >
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -top-20 right-0 h-80 w-80 rounded-full bg-[#E7E6EF]/60 blur-3xl"
-        />
-
         <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10">
-          <div className="rounded-[32px] bg-[#F3EBE4]/75 border border-[#E8DCCF] p-8 sm:p-10 flex flex-col lg:flex-row lg:items-end justify-between gap-8">
+          <div className="rounded-[32px] bg-[#FAF7F3] border border-[#C8A070]/45 shadow-[0_16px_38px_-20px_rgba(33,26,20,0.16)] p-8 sm:p-10 flex flex-col lg:flex-row lg:items-end justify-between gap-8">
             <Reveal>
               <SectionEyebrow>Curated Real Estate</SectionEyebrow>
               <h2 className="font-serif text-4xl sm:text-5xl font-normal leading-[1.1] text-[#211A14]">
@@ -124,7 +118,7 @@ export default function HomePage() {
               >
                 <Link
                   to={card.to}
-                  className={`group flex h-full flex-col bg-[#F3EBE4]/80 border border-[#E8DCCF] hover:border-[#C8A070] p-2.5 transition-colors duration-400 ${card.radiusClass}`}
+                  className={`group flex h-full flex-col bg-[#FAF7F3] border border-[#C8A070]/40 hover:border-[#C8A070] shadow-[0_16px_36px_-20px_rgba(33,26,20,0.16)] p-2.5 transition-all duration-300 ${card.radiusClass}`}
                 >
                   <div
                     className={`relative aspect-[4/3] overflow-hidden bg-[#211A14] ${card.imgRadiusClass}`}
@@ -138,7 +132,7 @@ export default function HomePage() {
                   </div>
                   <div className="flex flex-1 flex-col justify-between p-4 pt-5">
                     <div>
-                      <span className="inline-block rounded-full bg-[#E7E6EF]/80 px-3 py-1 text-[10px] font-medium uppercase tracking-[0.2em] text-[#211A14]">
+                      <span className="inline-block rounded-full bg-[#F3EBE4] border border-[#E8DCCF] px-3 py-1 text-[10px] font-medium uppercase tracking-[0.2em] text-[#211A14]">
                         {card.eyebrow}
                       </span>
                       <h3 className="mt-3 font-serif text-2xl text-[#211A14] group-hover:text-[#B08754] transition-colors">
@@ -150,7 +144,7 @@ export default function HomePage() {
                     </div>
                     <div className="mt-5 pt-4 border-t border-[#E8DCCF] flex items-center justify-between text-xs font-medium uppercase tracking-[0.2em] text-[#211A14]">
                       <span>{card.cta}</span>
-                      <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#FAF7F3] border border-[#E8DCCF] group-hover:border-[#C8A070] transition-colors">
+                      <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#F3EBE4] border border-[#C8A070]/40 group-hover:bg-[#211A14] group-hover:border-[#211A14] transition-colors">
                         <ArrowUpRight className="h-4 w-4 text-[#C8A070] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                       </span>
                     </div>
@@ -165,10 +159,10 @@ export default function HomePage() {
       <WhyChooseUs />
 
       {/* Homepage Closing Invitation Band */}
-      <section className="bg-[#FAF7F3] py-16 md:py-20">
+      <section className="bg-[#E8DCCF] py-16 md:py-20">
         <div className="mx-auto max-w-5xl px-6 lg:px-10">
           <Reveal>
-            <div className="rounded-[36px] bg-[#F3EBE4] border border-[#E8DCCF] px-8 py-14 sm:px-14 text-center">
+            <div className="rounded-[36px] bg-[#FAF7F3] border border-[#C8A070]/45 shadow-[0_18px_40px_-22px_rgba(33,26,20,0.16)] px-8 py-14 sm:px-14 text-center">
               <SectionEyebrow centered>Private Appointments</SectionEyebrow>
               <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-normal text-[#211A14] leading-tight">
                 Begin Your Search With{' '}
@@ -181,6 +175,11 @@ export default function HomePage() {
               <div className="mt-9">
                 <Link
                   to="/contact"
+                  state={{
+                    interest: 'General Luxury Property Enquiry',
+                    scrollToForm: true,
+                    requestKey: Date.now(),
+                  }}
                   className="group inline-flex items-center gap-3 rounded-full bg-[#C8A070] px-9 py-4 text-xs font-semibold uppercase tracking-[0.22em] text-[#211A14] hover:bg-[#211A14] hover:text-[#FAF7F3] transition-colors duration-300"
                 >
                   <span>Arrange a Consultation</span>

@@ -13,7 +13,7 @@ const ICON_MAP = {
 
 export default function WhyChooseUs() {
   return (
-    <section id="why-choose-us" className="bg-[#FAF7F3] py-8 md:py-12">
+    <section id="why-choose-us" className="bg-[#E8DCCF] py-8 md:py-12">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <div className="rounded-[36px] bg-[#211A14] px-6 py-16 sm:px-10 lg:px-14 lg:py-20 text-[#FAF7F3] border border-[#C8A070]/25">
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8 pb-12 border-b border-[#C8A070]/20">

@@ -14,7 +14,7 @@ export default function AboutPage() {
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
       transition={{ duration: 0.45, ease: LUXURY_EASE }}
-      className="bg-[#FAF7F3]"
+      className="bg-[#E8DCCF]"
     >
       {/* Unified About Us page (seamless light editorial header + content, no boxy dark banner border) */}
       <AboutSection

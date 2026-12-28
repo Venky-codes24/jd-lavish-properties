@@ -16,7 +16,7 @@ export default function App() {
     <MotionConfig reducedMotion="user">
       <BrowserRouter>
         <ScrollToTop />
-        <div className="min-h-screen flex flex-col bg-[#FAF7F3] text-[#211A14]">
+        <div className="min-h-screen flex flex-col bg-[#E8DCCF] text-[#211A14]">
           <Navbar />
           <main className="flex-1">
             <Routes>
