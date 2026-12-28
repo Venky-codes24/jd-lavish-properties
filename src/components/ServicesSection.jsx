@@ -6,9 +6,9 @@ import { LUXURY_EASE, Reveal } from './Reveal';
 
 export default function ServicesSection({ onSelectService }) {
   return (
-    <section id="services" className="bg-[#E8DCCF] py-16 md:py-24">
+    <section id="services" className="py-12 md:py-20">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8">
+        <div className="rounded-3xl bg-[#FAF7F3]/92 backdrop-blur-sm border border-[#D7C6B3] shadow-[0_16px_36px_-20px_rgba(33,26,20,0.18)] p-7 sm:p-9 flex flex-col lg:flex-row lg:items-end justify-between gap-8">
           <Reveal>
             <span className="text-[11px] font-medium uppercase tracking-[0.26em] text-[#211A14]/65">
               Advisory &amp; Representation

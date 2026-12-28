@@ -21,7 +21,7 @@ export default function Footer() {
   };
 
   return (
-    <footer className="bg-[#211A14] text-[#FAF7F3]">
+    <footer className="bg-[#211A14]/95 backdrop-blur-sm text-[#FAF7F3]">
       <div className="mx-auto max-w-7xl px-6 lg:px-10 py-16 md:py-20">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12">
           {/* Brand column */}

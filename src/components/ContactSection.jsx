@@ -68,13 +68,13 @@ export default function ContactSection({
     <section
       id="contact"
       ref={sectionRef}
-      className="scroll-mt-24 bg-[#E8DCCF] py-16 md:py-24"
+      className="scroll-mt-24 py-12 md:py-20"
     >
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
           {/* Left column: Private Office details */}
           <div className="lg:col-span-5 flex flex-col justify-between gap-8">
-            <div className="rounded-[32px] bg-[#FAF7F3] border border-[#C8A070]/45 shadow-[0_18px_40px_-22px_rgba(33,26,20,0.16)] p-8 sm:p-10">
+            <div className="rounded-[32px] bg-[#FAF7F3]/95 backdrop-blur-sm border border-[#C8A070]/45 shadow-[0_18px_40px_-22px_rgba(33,26,20,0.2)] p-8 sm:p-10">
               <Reveal>
                 <span className="text-[11px] font-medium uppercase tracking-[0.26em] text-[#C8A070]">
                   Private Consultation
@@ -147,7 +147,7 @@ export default function ContactSection({
             </div>
 
             <Reveal delay={0.25}>
-              <div className="rounded-3xl bg-[#211A14] p-8 text-[#FAF7F3]">
+              <div className="rounded-3xl bg-[#211A14]/95 backdrop-blur-sm p-8 text-[#FAF7F3] border border-[#C8A070]/25">
                 <span className="text-[10px] uppercase tracking-[0.24em] text-[#C8A070]">
                   Private Appointments
                 </span>
@@ -162,7 +162,7 @@ export default function ContactSection({
           {/* Right column: Enquiry Form */}
           <div className="lg:col-span-7">
             <Reveal delay={0.12}>
-              <div className="rounded-[32px] bg-[#FAF7F3] border border-[#C8A070]/45 shadow-[0_18px_40px_-22px_rgba(33,26,20,0.16)] p-8 sm:p-12">
+              <div className="rounded-[32px] bg-[#FAF7F3]/95 backdrop-blur-sm border border-[#C8A070]/45 shadow-[0_18px_40px_-22px_rgba(33,26,20,0.2)] p-8 sm:p-12">
                 {submitted ? (
                   <motion.div
                     initial={{ opacity: 0, y: 12 }}

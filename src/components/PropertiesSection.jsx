@@ -16,9 +16,9 @@ export default function PropertiesSection({
       : properties.filter((item) => item.type === activeCategory);
 
   return (
-    <section id="properties" className="bg-[#E8DCCF] py-16 md:py-24">
+    <section id="properties" className="py-12 md:py-20">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8">
+        <div className="rounded-3xl bg-[#FAF7F3]/92 backdrop-blur-sm border border-[#D7C6B3] shadow-[0_16px_36px_-20px_rgba(33,26,20,0.18)] p-7 sm:p-9 flex flex-col lg:flex-row lg:items-end justify-between gap-8">
           <Reveal>
             <span className="text-[11px] font-medium uppercase tracking-[0.26em] text-[#211A14]/65">
               Featured Portfolio
@@ -43,7 +43,7 @@ export default function PropertiesSection({
             <div
               role="tablist"
               aria-label="Property categories"
-              className="inline-flex flex-wrap items-center gap-1.5 rounded-3xl sm:rounded-full bg-[#FAF7F3] border border-[#D7C6B3] p-1.5"
+              className="inline-flex flex-wrap items-center gap-1.5 rounded-3xl sm:rounded-full bg-[#FAF7F3]/95 backdrop-blur-sm border border-[#D7C6B3] p-1.5"
             >
               {PROPERTY_CATEGORIES.map((category) => {
                 const isActive = activeCategory === category;
@@ -94,7 +94,7 @@ export default function PropertiesSection({
                   ease: LUXURY_EASE,
                 }}
                 whileHover={{ y: -4 }}
-                className="group flex flex-col overflow-hidden rounded-2xl bg-[#FAF7F3] border border-[#D7C6B3] hover:border-[#C8A070] shadow-[0_14px_32px_-18px_rgba(33,26,20,0.16)] transition-all duration-300"
+                className="group flex flex-col overflow-hidden rounded-2xl bg-[#FAF7F3]/95 backdrop-blur-sm border border-[#D7C6B3] hover:border-[#C8A070] shadow-[0_16px_36px_-18px_rgba(33,26,20,0.2)] transition-all duration-300"
               >
                 <div className="relative overflow-hidden aspect-[4/3] bg-[#211A14]">
                   <img

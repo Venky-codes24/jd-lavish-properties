@@ -15,7 +15,7 @@ export default function WhyChooseUs() {
   return (
     <section
       id="why-choose-us"
-      className="bg-[#211A14] py-24 md:py-32 text-[#FAF7F3]"
+      className="bg-[#211A14]/92 backdrop-blur-sm py-24 md:py-32 text-[#FAF7F3]"
     >
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-14 lg:gap-16 items-start">

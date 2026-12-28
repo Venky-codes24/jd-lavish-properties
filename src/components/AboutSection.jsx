@@ -55,21 +55,15 @@ export default function AboutSection({ onEnquireClick, showBreadcrumb = false })
   return (
     <section
       id="about"
-      className={`relative overflow-hidden bg-[#E8DCCF] ${
+      className={`relative overflow-hidden ${
         showBreadcrumb
-          ? 'pt-32 sm:pt-36 lg:pt-40 pb-20 lg:pb-28'
-          : 'py-20 sm:py-24 lg:py-32'
+          ? 'pt-28 sm:pt-32 lg:pt-36 pb-20 lg:pb-24'
+          : 'py-20 sm:py-24 lg:py-28'
       }`}
     >
-      {/* Subtle lavender ambient shape */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -top-24 right-0 h-96 w-96 rounded-full bg-[#E7E6EF]/60 blur-3xl"
-      />
-
       <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10">
         {/* Clean Editorial Header */}
-        <div className="border-b border-[#D5C3B0] pb-12">
+        <div className="rounded-3xl bg-[#FAF7F3]/92 backdrop-blur-sm border border-[#D7C6B3] shadow-[0_16px_38px_-20px_rgba(33,26,20,0.2)] p-7 sm:p-10 lg:p-12">
           <div className="flex flex-wrap items-center justify-between gap-4">
             <motion.div
               initial={{ opacity: 0, y: 12 }}
@@ -239,11 +233,8 @@ export default function AboutSection({ onEnquireClick, showBreadcrumb = false })
         </div>
 
         {/* Brand Values: Asymmetric editorial blocks */}
-        <div
-          id="about-values"
-          className="mt-24 lg:mt-28 pt-14 border-t border-[#D5C3B0]"
-        >
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div id="about-values" className="mt-20 lg:mt-24">
+          <div className="rounded-3xl bg-[#FAF7F3]/92 backdrop-blur-sm border border-[#D7C6B3] shadow-[0_16px_36px_-20px_rgba(33,26,20,0.18)] p-7 sm:p-9 flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
             <motion.div
               initial={{ opacity: 0, y: 18 }}
               whileInView={{ opacity: 1, y: 0 }}

@@ -53,7 +53,6 @@ export default function HomePage() {
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       transition={{ duration: 0.4, ease: LUXURY_EASE }}
-      className="bg-[#E8DCCF]"
     >
       <Hero
         onExploreClick={() => navigate('/properties')}
@@ -69,11 +68,11 @@ export default function HomePage() {
       />
 
       {/* Homepage Destination Overview */}
-      <section id="highlights" className="bg-[#E8DCCF] py-24 md:py-28">
+      <section id="highlights" className="py-20 md:py-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-10">
-          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8 pb-12 border-b border-[#D5C3B0]">
+          <div className="rounded-3xl bg-[#FAF7F3]/92 backdrop-blur-sm border border-[#D7C6B3] shadow-[0_16px_38px_-20px_rgba(33,26,20,0.2)] p-8 sm:p-10 flex flex-col lg:flex-row lg:items-end justify-between gap-8">
             <Reveal>
-              <span className="text-[11px] font-medium uppercase tracking-[0.26em] text-[#211A14]/65">
+              <span className="text-[11px] font-medium uppercase tracking-[0.26em] text-[#B08754]">
                 Curated Real Estate
               </span>
               <h2 className="mt-3 font-serif text-4xl sm:text-5xl font-normal leading-[1.1] text-[#211A14]">
@@ -90,7 +89,7 @@ export default function HomePage() {
             </Reveal>
           </div>
 
-          <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-7">
+          <div className="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-7">
             {DESTINATION_CARDS.map((card, idx) => (
               <motion.div
                 key={card.to}
@@ -105,7 +104,7 @@ export default function HomePage() {
               >
                 <Link
                   to={card.to}
-                  className="group flex h-full flex-col overflow-hidden rounded-2xl bg-[#FAF7F3] border border-[#D7C6B3] hover:border-[#C8A070] shadow-[0_14px_30px_-18px_rgba(33,26,20,0.16)] transition-all duration-300"
+                  className="group flex h-full flex-col overflow-hidden rounded-2xl bg-[#FAF7F3]/95 backdrop-blur-sm border border-[#D7C6B3] hover:border-[#C8A070] shadow-[0_16px_36px_-18px_rgba(33,26,20,0.22)] transition-all duration-300"
                 >
                   <div className="relative aspect-[4/3] overflow-hidden bg-[#211A14]">
                     <img
@@ -141,33 +140,35 @@ export default function HomePage() {
 
       <WhyChooseUs />
 
-      {/* Clean Full-Width Closing Consultation Band */}
-      <section className="bg-[#FAF7F3] py-20 md:py-24 border-b border-[#E8DCCF]">
-        <div className="mx-auto max-w-4xl px-6 lg:px-10 text-center">
+      {/* Closing Consultation Invitation */}
+      <section className="py-16 md:py-20">
+        <div className="mx-auto max-w-4xl px-6 lg:px-10">
           <Reveal>
-            <span className="text-[11px] font-medium uppercase tracking-[0.26em] text-[#C8A070]">
-              Private Appointments
-            </span>
-            <h2 className="mt-3 font-serif text-3xl sm:text-4xl md:text-5xl font-normal text-[#211A14] leading-tight">
-              Begin Your Search With JD Lavish
-            </h2>
-            <p className="mt-4 max-w-xl mx-auto text-sm sm:text-base leading-relaxed text-[#211A14]/75 font-light">
-              Speak directly with our advisory desk for private viewings,
-              bespoke acquisition guidance, or representation enquiries.
-            </p>
-            <div className="mt-9">
-              <Link
-                to="/contact"
-                state={{
-                  interest: 'General Luxury Property Enquiry',
-                  scrollToForm: true,
-                  requestKey: Date.now(),
-                }}
-                className="group inline-flex items-center gap-3 rounded-full bg-[#211A14] px-9 py-4 text-xs font-semibold uppercase tracking-[0.2em] text-[#FAF7F3] hover:bg-[#C8A070] hover:text-[#211A14] transition-colors duration-300"
-              >
-                <span>Arrange a Consultation</span>
-                <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
-              </Link>
+            <div className="rounded-3xl bg-[#FAF7F3]/95 backdrop-blur-sm border border-[#D7C6B3] shadow-[0_18px_40px_-20px_rgba(33,26,20,0.22)] px-8 py-14 sm:px-14 text-center">
+              <span className="text-[11px] font-medium uppercase tracking-[0.26em] text-[#C8A070]">
+                Private Appointments
+              </span>
+              <h2 className="mt-3 font-serif text-3xl sm:text-4xl md:text-5xl font-normal text-[#211A14] leading-tight">
+                Begin Your Search With JD Lavish
+              </h2>
+              <p className="mt-4 max-w-xl mx-auto text-sm sm:text-base leading-relaxed text-[#211A14]/75 font-light">
+                Speak directly with our advisory desk for private viewings,
+                bespoke acquisition guidance, or representation enquiries.
+              </p>
+              <div className="mt-9">
+                <Link
+                  to="/contact"
+                  state={{
+                    interest: 'General Luxury Property Enquiry',
+                    scrollToForm: true,
+                    requestKey: Date.now(),
+                  }}
+                  className="group inline-flex items-center gap-3 rounded-full bg-[#211A14] px-9 py-4 text-xs font-semibold uppercase tracking-[0.2em] text-[#FAF7F3] hover:bg-[#C8A070] hover:text-[#211A14] transition-colors duration-300"
+                >
+                  <span>Arrange a Consultation</span>
+                  <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+                </Link>
+              </div>
             </div>
           </Reveal>
         </div>

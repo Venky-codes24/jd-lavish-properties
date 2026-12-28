@@ -22,24 +22,23 @@ export default function TestimonialsSection() {
   const current = TESTIMONIAL_PLACEHOLDERS[activeIndex];
 
   return (
-    <section
-      id="testimonials"
-      className="bg-[#FAF7F3] py-20 md:py-24 border-t border-[#D8C7B4]"
-    >
+    <section id="testimonials" className="py-14 md:py-20">
       <div className="mx-auto max-w-4xl px-6 lg:px-10 text-center">
-        <Reveal>
-          <span className="text-[11px] font-medium uppercase tracking-[0.26em] text-[#C8A070]">
-            Client Perspectives
-          </span>
-          <h2 className="mt-3 font-serif text-4xl sm:text-5xl font-normal leading-[1.1] text-[#211A14]">
-            What Our Clients Say
-          </h2>
-          <p className="mt-3 text-xs uppercase tracking-[0.2em] text-[#211A14]/50">
-            Placeholder cards prepared for verified client feedback
-          </p>
-        </Reveal>
+        <div className="rounded-3xl bg-[#FAF7F3]/92 backdrop-blur-sm border border-[#D7C6B3] shadow-[0_16px_36px_-20px_rgba(33,26,20,0.18)] px-6 py-9 sm:px-10">
+          <Reveal>
+            <span className="text-[11px] font-medium uppercase tracking-[0.26em] text-[#C8A070]">
+              Client Perspectives
+            </span>
+            <h2 className="mt-3 font-serif text-4xl sm:text-5xl font-normal leading-[1.1] text-[#211A14]">
+              What Our Clients Say
+            </h2>
+            <p className="mt-3 text-xs uppercase tracking-[0.2em] text-[#211A14]/50">
+              Placeholder cards prepared for verified client feedback
+            </p>
+          </Reveal>
+        </div>
 
-        <div className="mt-12 relative rounded-3xl border border-[#D7C6B3] bg-[#F3EBE4] px-6 py-12 sm:px-14 sm:py-14">
+        <div className="mt-8 relative rounded-3xl border border-[#D7C6B3] bg-[#FAF7F3]/95 backdrop-blur-sm shadow-[0_18px_40px_-22px_rgba(33,26,20,0.2)] px-6 py-12 sm:px-14 sm:py-14">
           <Quote
             className="mx-auto h-7 w-7 text-[#C8A070]"
             strokeWidth={1.35}

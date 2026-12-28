@@ -16,7 +16,21 @@ export default function App() {
     <MotionConfig reducedMotion="user">
       <BrowserRouter>
         <ScrollToTop />
-        <div className="min-h-screen flex flex-col bg-[#E8DCCF] text-[#211A14]">
+
+        {/* Fixed whole-website real estate architectural background */}
+        <div
+          aria-hidden="true"
+          className="fixed inset-0 z-0 pointer-events-none overflow-hidden"
+        >
+          <img
+            src="/images/hero-mansion.jpg"
+            alt=""
+            className="h-full w-full object-cover object-center"
+          />
+          <div className="absolute inset-0 bg-[#E8DCCF]/55 backdrop-blur-[1.5px]" />
+        </div>
+
+        <div className="relative z-10 min-h-screen flex flex-col text-[#211A14]">
           <Navbar />
           <main className="flex-1">
             <Routes>
